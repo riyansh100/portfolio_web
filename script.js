@@ -1,18 +1,3 @@
-// ---------- Theme toggle (persisted) ----------
-(function () {
-  const root = document.documentElement;
-  const toggle = document.getElementById('theme-toggle');
-  const saved = localStorage.getItem('theme');
-  if (saved === 'light' || saved === 'dark') {
-    root.setAttribute('data-theme', saved);
-  }
-  toggle.addEventListener('click', () => {
-    const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-    root.setAttribute('data-theme', next);
-    localStorage.setItem('theme', next);
-  });
-})();
-
 // ---------- Mobile nav (hamburger) ----------
 (function () {
   const toggle = document.getElementById('nav-toggle');
@@ -66,11 +51,11 @@ document.getElementById('year').textContent = new Date().getFullYear();
     },
     {
       cmd: 'cat about.md',
-      out: 'incoming MS CS @ NYU Tandon · building offline RAG + Go market-data backends.'
+      out: 'MS CS @ NYU Tandon · building agentic AI, Go backends & MLOps pipelines.'
     },
     {
       cmd: 'ls ~/interests',
-      out: 'ai-ml-systems/  distributed-backends/  coffee/  claude/'
+      out: 'agentic-ai/  distributed-backends/  mlops/  coffee/  claude/'
     },
     {
       cmd: 'echo $STATUS',
@@ -78,7 +63,7 @@ document.getElementById('year').textContent = new Date().getFullYear();
     },
     {
       cmd: 'git log --oneline -1',
-      out: 'feat: shipped FinRAG → 100% offline doc Q&A with zero data egress'
+      out: 'feat: ad-exchange → 53K auctions/sec at &lt;7ms p99, zero overspend'
     },
     {
       cmd: 'fortune',

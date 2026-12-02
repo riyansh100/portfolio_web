@@ -1,13 +1,14 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#efe3d2" />
   <title>Riyansh Sachdev</title>
-  <meta name="description" content="Riyansh Sachdev" />
+  <meta name="description" content="Riyansh Sachdev — MS CS @ NYU Tandon. AI systems, distributed backends, and MLOps." />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,500&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="icon" type="image/jpeg" href="assets/r1.png" />
   <link rel="apple-touch-icon" href="assets/r1.png" />
   <link rel="stylesheet" href="styles.css" />
@@ -21,16 +22,14 @@
     <a href="#top" class="brand"><span class="brand-prompt">$</span> riyansh<span class="brand-cursor">_</span></a>
     <nav class="nav-links" id="nav-links">
       <a href="#about"><span class="nav-num">01.</span> about</a>
-      <a href="#experience"><span class="nav-num">02.</span> experience</a>
-      <a href="#projects"><span class="nav-num">03.</span> projects</a>
-      <a href="#publications"><span class="nav-num">04.</span> writing</a>
-      <a href="#contact"><span class="nav-num">05.</span> contact</a>
+      <a href="#skills"><span class="nav-num">02.</span> skills</a>
+      <a href="#experience"><span class="nav-num">03.</span> experience</a>
+      <a href="#projects"><span class="nav-num">04.</span> projects</a>
+      <a href="#publications"><span class="nav-num">05.</span> writing</a>
+      <a href="#certs"><span class="nav-num">06.</span> certs</a>
+      <a href="#contact"><span class="nav-num">07.</span> contact</a>
     </nav>
     <div class="nav-actions">
-      <button id="theme-toggle" class="theme-toggle" aria-label="Toggle color theme">
-        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
-        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-      </button>
       <button id="nav-toggle" class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
         <span></span><span></span><span></span>
       </button>
@@ -57,10 +56,9 @@
         <h1>Hey, I'm <span class="name-grad">Riyansh</span>!</h1>
         <p class="tagline">I build <span class="accent">AI systems</span>, <span class="accent">distributed backends</span>, and the occasional thing in between.</p>
         <p class="meta">
-          <span class="pill"><span class="pill-dot"></span> Computer Engineer</span>
-          <span class="pill"><span class="pill-dot"></span> Navi Mumbai, India</span>
-          <span class="pill"><span class="pill-dot"></span> Incoming MS CS @ NYU Tandon · Fall 2026</span>
-          
+          <span class="pill"><span class="pill-dot"></span> MS CS @ NYU Tandon</span>
+          <span class="pill"><span class="pill-dot"></span> Jersey City, NJ</span>
+          <span class="pill"><span class="pill-dot"></span> BI Assistant @ NYU</span>
         </p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="assets/RiyanshSachdevResume.pdf" download>Download Resume <span class="btn-arrow">↓</span></a>
@@ -73,7 +71,7 @@
         </div>
       </div>
       <div class="hero-avatar">
-        <div class="photo-stack" id="photo-stack" data-images="assets/r3.jpeg,assets/p1 2.jpeg,assets/p2 2.jpeg" aria-label="Photos of Riyansh — click or tap to shuffle">
+        <div class="photo-stack" id="photo-stack" data-images="assets/nyu-talk.jpeg,assets/p2 2.jpeg,assets/headshot.jpeg" aria-label="Photos of Riyansh — click or tap to shuffle">
           <div class="stack-placeholder">RS</div>
         </div>
         <button class="stack-shuffle" id="stack-shuffle" aria-label="Shuffle photos">
@@ -89,17 +87,17 @@
         <h2><span class="section-num">01.</span> About</h2>
         <div class="about-grid">
           <div>
-            <p>I'm a computer engineering senior at <strong>NMIMS, Mumbai</strong> (CGPA 3.61/4.0), heading to <strong>NYU Tandon</strong> this fall for my Master's in Computer Science.</p>
-            <p>Currently working as an SDE intern at <strong>Finseal Software Services</strong>, where I'm building retrieval-augmented LLM tooling and real-time market-data backends. Prior to that, I shipped analytics dashboards as a business analyst, published a peer-reviewed NL-to-SQL paper at ICAIDISS 2026, and won the national <strong>Toycathon</strong> hosted by India's Ministry of Education.</p>
+            <p>I'm a Master's student in Computer Science at <strong>NYU Tandon</strong> (2026–2028). Before that I earned my BTech in Computer Engineering from <strong>NMIMS MPSTME, Mumbai</strong> (CGPA 3.63/4.0).</p>
+            <p>At NYU I work as a <strong>Business Intelligence Assistant</strong>, writing SQL over the alumni donor database and migrating Tableau/SSRS reports into the CRM data warehouse. Before that I was an SDE intern at <strong>Finseal Software Services</strong>, where I built a real-time Go market-data backend (TradeFlow) and a fact-grounded financial RAG system (FinRAG). I've also shipped analytics dashboards as a business analyst, published a peer-reviewed NL-to-SQL paper at ICAIDISS 2026, and won the national <strong>Toycathon</strong> hosted by India's Ministry of Education.</p>
             <p>I'm most excited by the messy seam between <strong>AI/ML systems and production infra</strong> — fast retrieval, low-latency streaming, things that have to actually work under load.</p>
           </div>
           <aside class="quick-facts">
             <h3>Quick facts</h3>
             <ul>
-              <li><span>Education</span><strong>BTech in Computer Engineering</strong></li>
-              <li><span>Currently</span><strong>SDE Intern @ Finseal</strong></li>
-              <li><span>Location</span><strong>Navi Mumbai, India</strong></li>
-              <li><span>Focus</span><strong>AI/ML systems, backend infra</strong></li>
+              <li><span>Education</span><strong>MS CS @ NYU Tandon</strong></li>
+              <li><span>Currently</span><strong>BI Assistant @ NYU</strong></li>
+              <li><span>Location</span><strong>Jersey City, NJ</strong></li>
+              <li><span>Focus</span><strong>Agentic AI, distributed backends, MLOps</strong></li>
             </ul>
           </aside>
         </div>
@@ -113,19 +111,35 @@
         <div class="skills-grid">
           <div class="skill-card">
             <h3>Languages</h3>
-            <p>Java · Python · C++ · Go · R · JavaScript · HTML · CSS</p>
+            <p>Java · Python · C++ · Go · SQL · JavaScript / TypeScript · Bash</p>
           </div>
           <div class="skill-card">
-            <h3>AI / ML</h3>
-            <p>PyTorch · TensorFlow · Transformers · LangChain · LangGraph · RAG · ChromaDB · Scikit-Learn · OpenCV · MediaPipe</p>
+            <h3>Backend &amp; Distributed Systems</h3>
+            <p>Microservices · REST · gRPC / Protobuf · WebSockets · Event-driven &amp; real-time streaming · Low-latency systems · Spring Boot · Django / DRF · NGINX</p>
           </div>
           <div class="skill-card">
-            <h3>Data &amp; Infra</h3>
-            <p>PostgreSQL · MySQL · Redis · SQLite · Apache Hive · HBase · Spark · Hadoop · Tableau · Firebase</p>
+            <h3>Generative &amp; Agentic AI</h3>
+            <p>LLM APIs · RAG · Hybrid retrieval (BM25 + vector) · Cross-encoder reranking · Tool use · Multi-agent orchestration · Structured outputs · Eval harnesses · LangChain · LangGraph · OpenAI Agents SDK · CrewAI · AutoGen · MCP · Hugging Face</p>
           </div>
           <div class="skill-card">
-            <h3>Tools</h3>
-            <p>Git · GitHub Actions · Docker · Postman · NGINX · Flask · Gorilla Websockets · Sentinels · Android Studio</p>
+            <h3>ML &amp; MLOps</h3>
+            <p>LightGBM · Feature engineering · Calibration · Out-of-time validation · CNNs · Transformers · PyTorch · TensorFlow · Scikit-Learn · MLflow · DVC · Drift monitoring · Automated retraining</p>
+          </div>
+          <div class="skill-card">
+            <h3>Data</h3>
+            <p>PostgreSQL · MySQL · SQL Server · SQLite · Redis · ChromaDB · Query optimization · Schema design · Data warehousing · ETL pipelines · Spark · Hive</p>
+          </div>
+          <div class="skill-card">
+            <h3>Cloud &amp; DevOps</h3>
+            <p>AWS (Cloud Architecting) · Docker · Kubernetes · GitHub Actions CI/CD · Linux · Monitoring &amp; observability · Git</p>
+          </div>
+          <div class="skill-card">
+            <h3>CS Foundations</h3>
+            <p>Data structures &amp; algorithms · Complexity analysis · OOD · System design · Concurrency &amp; multithreading</p>
+          </div>
+          <div class="skill-card">
+            <h3>Practices</h3>
+            <p>Agile / Scrum · SDLC · Unit &amp; integration testing · Code reviews · Technical documentation</p>
           </div>
         </div>
       </div>
@@ -138,14 +152,27 @@
         <ol class="timeline">
           <li>
             <div class="t-meta">
-              <span class="t-date">Jan 2026 — Present</span>
+              <span class="t-date">Sep 2026 — Present</span>
+            </div>
+            <div class="t-body">
+              <h3>Business Intelligence Assistant</h3>
+              <p class="t-org">New York University · New York, NY</p>
+              <ul>
+                <li>Analysing NYU's alumni donor database — writing and interpreting SQL to fulfil data-retrieval and reporting requests.</li>
+                <li>Migrating Tableau/SSRS reports to the CRM data warehouse with validation checks.</li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <div class="t-meta">
+              <span class="t-date">Jan — Jun 2026</span>
             </div>
             <div class="t-body">
               <h3>Software Development Engineering Intern</h3>
               <p class="t-org">Finseal Software Services Pvt. Ltd.</p>
               <ul>
-                <li><a href="http://github.com/riyansh100/finrag" target="_blank" rel="noopener">FinRAG</a> — Fully offline RAG assistant for document Q&amp;A using Llama 3.1 8B + nomic-embed via Ollama, ChromaDB, and LangChain. Zero API calls or data egress; MMR retrieval with metadata filtering to suppress boilerplate and scope answers per document.</li>
-                <li><a href="https://github.com/riyansh100/chat-backend" target="_blank" rel="noopener">TradeFlow</a> — Real-time market-data backend in Go ingesting live Binance feeds across 6 streaming analytics engines. Sustained 500 concurrent WebSocket clients over 300 instruments — 776K messages delivered with 0 drops at ~100ms avg latency and stable ~10MB memory.</li>
+                <li><a href="https://github.com/riyansh100/chat-backend" target="_blank" rel="noopener">TradeFlow</a> — Real-time market-data backend in Go ingesting live exchange feeds across 6 streaming analytics engines. Sustained 500 concurrent clients over 300 instruments — 776K messages delivered with 0 drops at ~100ms avg latency and ~10MB memory.</li>
+                <li><a href="https://github.com/riyansh100/finrag" target="_blank" rel="noopener">FinRAG</a> — Fact-grounded financial AI system: LangChain RAG with hybrid BM25 + vector retrieval over ChromaDB and cross-encoder reranking, hitting ~91% answer groundedness, plus a compounding SQL fact-cache and a Plotly reporting/analysis dashboard.</li>
               </ul>
             </div>
           </li>
@@ -185,11 +212,38 @@
         <div class="projects-grid">
           <article class="project-card">
             <header>
+              <h3><a href="https://github.com/riyansh100/ad-exchange" target="_blank" rel="noopener">Ad-Exchange Backend</a></h3>
+              <span class="proj-date">Sep 2026</span>
+            </header>
+            <p>Real-time ad exchange in Go serving ~53K second-price auctions/sec at &lt;7ms p99. Redis-backed serving index is 49–262× faster than direct SQL; atomic Lua budget reservation means zero overspend under load, and HMAC-signed impression tokens make billing tamper-proof.</p>
+            <div class="proj-tags"><span>Go</span><span>Redis</span><span>PostgreSQL</span><span>Concurrency</span></div>
+          </article>
+
+          <article class="project-card">
+            <header>
+              <h3><a href="https://github.com/riyansh100/riskflux" target="_blank" rel="noopener">RiskFlux — Loan Default MLOps</a></h3>
+              <span class="proj-date">Sep 2026</span>
+            </header>
+            <p>End-to-end credit-risk MLOps pipeline on 954K Lending Club loans. The calibrated LightGBM beat the lender's own pricing at ranking risk (AUC 0.688 vs 0.663) and cut out-of-time losses by $7.1M, with DVC versioning, MLflow registry, drift monitoring and automated retraining.</p>
+            <div class="proj-tags"><span>LightGBM</span><span>MLflow</span><span>DVC</span><span>FastAPI</span><span>Docker</span></div>
+          </article>
+
+          <article class="project-card">
+            <header>
+              <h3><a href="https://github.com/riyansh100/agentic-ai-coursework/tree/main/agents/2_openai" target="_blank" rel="noopener">Deep Research Agent</a></h3>
+              <span class="proj-date">Jul 2026</span>
+            </header>
+            <p>Multi-agent research pipeline on the OpenAI Agents SDK — specialized Planner, Search, Writer and Emailer agents orchestrated via programmatic Runner.run() calls, with Structured Outputs for reliable, modular workflows.</p>
+            <div class="proj-tags"><span>OpenAI Agents SDK</span><span>Multi-agent</span><span>Structured Outputs</span></div>
+          </article>
+
+          <article class="project-card">
+            <header>
               <h3><a href="https://github.com/riyansh100/finrag" target="_blank" rel="noopener">FinRAG</a></h3>
               <span class="proj-date">2026</span>
             </header>
-            <p>Fully offline RAG assistant for document Q&amp;A using Llama 3.1 8B + nomic-embed via Ollama, ChromaDB, and LangChain. Zero API calls or data egress; MMR retrieval with metadata filtering scopes answers per document.</p>
-            <div class="proj-tags"><span>LangChain</span><span>Ollama</span><span>ChromaDB</span><span>RAG</span></div>
+            <p>Fact-grounded RAG chatbot for financial filings: hybrid BM25 + vector retrieval over ChromaDB, cross-encoder reranking, table-aware chunking, ~91% answer groundedness, a Redis → SQL fact-cache, deterministic figure verification, and a Plotly dashboard.</p>
+            <div class="proj-tags"><span>LangChain</span><span>ChromaDB</span><span>RAG</span><span>Django</span></div>
           </article>
 
           <article class="project-card">
@@ -197,8 +251,17 @@
               <h3><a href="https://github.com/riyansh100/chat-backend" target="_blank" rel="noopener">TradeFlow</a></h3>
               <span class="proj-date">2026</span>
             </header>
-            <p>Real-time market-data backend in Go ingesting live Binance feeds across 6 streaming analytics engines. Sustained 500 concurrent WebSocket clients over 300 instruments — 776K messages, 0 drops, ~100ms avg latency, ~10MB stable memory.</p>
-            <div class="proj-tags"><span>Go</span><span>WebSockets</span><span>Real-time</span></div>
+            <p>Real-time market-data backend in Go across 6 streaming analytics engines. Sustained 500 concurrent WebSocket clients over 300 instruments — 776K messages, 0 drops, ~100ms avg latency, ~10MB memory — with Redis Sentinel failover.</p>
+            <div class="proj-tags"><span>Go</span><span>WebSockets</span><span>Redis</span><span>Real-time</span></div>
+          </article>
+
+          <article class="project-card">
+            <header>
+              <h3><a href="https://github.com/riyansh100/distributed-order-system" target="_blank" rel="noopener">Distributed Order System</a></h3>
+              <span class="proj-date">Jan 2026</span>
+            </header>
+            <p>Go microservices with REST at the edge and gRPC internally — an orchestrating order service, PostgreSQL as source of truth and a cache-aside Redis layer — built to study tail latency and failure isolation.</p>
+            <div class="proj-tags"><span>Go</span><span>gRPC</span><span>PostgreSQL</span><span>Redis</span></div>
           </article>
 
           <article class="project-card">
@@ -304,6 +367,11 @@
       <div class="section-inner">
         <h2><span class="section-num">06.</span> Certifications</h2>
         <ul class="cert-list">
+          <li>
+            <strong><a href="https://www.udemy.com/course/the-complete-agentic-ai-engineering-course/" target="_blank" rel="noopener">AI Engineer — Agentic AI Track: Agents &amp; MCP (Ed Donner)</a></strong>
+            <span class="cert-date">In progress</span>
+            <p>Multi-agent projects with OpenAI Agents SDK, CrewAI, LangGraph, AutoGen and MCP servers — orchestration, tool calling, autonomous workflows.</p>
+          </li>
           <li>
             <strong><a href="https://coursera.org/share/6404db0b8a9e0315eda23c110b67c08c" target="_blank" rel="noopener">IBM RAG & Agentic AI Professional Certificate</a></strong>
             <span class="cert-date">May 2026</span>
