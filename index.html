@@ -61,8 +61,7 @@
           <span class="pill"><span class="pill-dot"></span> BI Assistant @ NYU</span>
         </p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="assets/RiyanshSachdevResume.pdf" download>Download Resume <span class="btn-arrow">↓</span></a>
-          <a class="btn btn-ghost" href="#contact">Get in touch <span class="btn-arrow">→</span></a>
+          <a class="btn btn-primary" href="#contact">Get in touch <span class="btn-arrow">→</span></a>
         </div>
         <div class="social">
           <a href="https://github.com/riyansh100" target="_blank" rel="noopener">GitHub ↗</a>
@@ -212,6 +211,24 @@
         <div class="projects-grid">
           <article class="project-card">
             <header>
+              <h3><a href="https://github.com/riyansh100/Team-Epoch" target="_blank" rel="noopener">Dataset Search with LLM Descriptions</a></h3>
+              <span class="proj-date">Dec 2026</span>
+            </header>
+            <p>Information retrieval project (NYU Big Data, team of 4) testing whether LLM-written descriptions make open datasets easier to find, on 37 queries and 437 tables. I built the query-adaptive, multi-level descriptions: with BM25 on human-labelled pools they matched the AutoDDG search baseline (NDCG@20 0.76 vs 0.75) using about 1/7 of the tokens.</p>
+            <div class="proj-tags"><span>Information Retrieval</span><span>BM25</span><span>NDCG</span><span>LLMs</span><span>Python</span></div>
+          </article>
+
+          <article class="project-card">
+            <header>
+              <h3>Uni Pay</h3>
+              <span class="proj-date">Dec 2026</span>
+            </header>
+            <p>Digital campus wallet for NYU students to send, earn and spend campus credits, built in Ruby on Rails by a team of 8 (NYU Software Engineering). I implemented SMS verification for high-value transfers, SendGrid email receipts and webhooks, and the dispute history, and restyled the app to match the Figma design.</p>
+            <div class="proj-tags"><span>Ruby on Rails</span><span>PostgreSQL</span><span>Twilio</span><span>SendGrid</span><span>RSpec</span></div>
+          </article>
+
+          <article class="project-card">
+            <header>
               <h3><a href="https://github.com/riyansh100/ad-exchange" target="_blank" rel="noopener">Ad-Exchange Backend</a></h3>
               <span class="proj-date">Sep 2026</span>
             </header>
@@ -224,7 +241,7 @@
               <h3><a href="https://github.com/riyansh100/riskflux" target="_blank" rel="noopener">RiskFlux — Loan Default MLOps</a></h3>
               <span class="proj-date">Sep 2026</span>
             </header>
-            <p>End-to-end credit-risk MLOps pipeline on 954K Lending Club loans. The calibrated LightGBM beat the lender's own pricing at ranking risk (AUC 0.688 vs 0.663) and cut out-of-time losses by $7.1M, with DVC versioning, MLflow registry, drift monitoring and automated retraining.</p>
+            <p>End-to-end credit-risk MLOps pipeline on 954K Lending Club loans. The calibrated LightGBM ranked risk better than the lender's own interest rate (AUC 0.688 vs 0.663) and, in an out-of-time backtest, avoided $7.1M in losses compared with approving every loan. Includes DVC versioning, MLflow registry, drift monitoring and automated retraining.</p>
             <div class="proj-tags"><span>LightGBM</span><span>MLflow</span><span>DVC</span><span>FastAPI</span><span>Docker</span></div>
           </article>
 
